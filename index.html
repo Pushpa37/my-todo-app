@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Organise your day, one task at a time.</p>
+
+        <div class="input-area">
+
+            <input type="text" id="taskInput" placeholder="Enter a task">
+
+            <select id="priorityInput">
+                <option value="High">High</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="Low">Low</option>
+            </select>
+
+            <button id="addBtn">Add</button>
+
+        </div>
+
+        <h2>
+            My Tasks (<span id="taskCount">0</span>)
+        </h2>
+
+        <p>
+            Completed: <span id="completedCount">0</span>
+            | Pending: <span id="pendingCount">0</span>
+        </p>
+
+        <p>
+            Completion: <span id="completionPercentage">0%</span>
+        </p>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+        <div class="filter-area">
+
+            <label for="filterInput">Filter tasks:</label>
+
+            <select id="filterInput">
+                <option value="All">All Tasks</option>
+                <option value="Completed">Completed</option>
+                <option value="Pending">Pending</option>
+                <option value="High">High Priority</option>
+            </select>
+
+            <label for="sortInput">Sort:</label>
+
+            <select id="sortInput">
+                <option value="Default">Default Order</option>
+                <option value="HighToLow">High to Low</option>
+                <option value="LowToHigh">Low to High</option>
+            </select>
+
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <button id="clearBtn">Clear All</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
